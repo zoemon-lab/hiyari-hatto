@@ -1,0 +1,27 @@
+{
+  "name": "ヒヤリハット｜けが・ヒヤリハットの記録と分析（PIN）",
+  "short_name": "ヒヤリハット",
+  "description": "記録：日時・場所（校内の場所の一覧はなおせる）・場面（授業・休み時間・給食・清掃・部活動・行事・登下校）・けが／ヒヤリハット・けがの種類（すり傷・打撲・ねんざ・骨折の疑い・切り傷・頭を打った・鼻血・やけど・熱中症など）・程度（ヒヤリ／保健室",
+  "id": "/hiyari-hatto/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
